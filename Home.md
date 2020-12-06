@@ -16,7 +16,7 @@
 
 **STEPS FOR RUN CODE**
 
-**1.  Open Anaconda Command Prompt **
+**1.  Open Anaconda Command Prompt**
 
 **(Go to project file directory and then type Command following given below)**
 
