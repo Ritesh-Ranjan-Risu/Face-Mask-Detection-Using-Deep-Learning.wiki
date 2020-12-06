@@ -15,11 +15,16 @@
 ### 7. scipy==1.4.1
 
 **STEPS FOR RUN CODE**
-pip install -r requirements.txt
 
-train_mask_detector.py
+**1. * Open Anaconda Command Prompt **
 
-python detect_mask_video.py
+**(Go to project file directory and then type Command following given below)**
+
+**2. pip install -r requirements.txt**
+
+**3. train_mask_detector.py**
+
+**4. python detect_mask_video.py**
 
 
 
